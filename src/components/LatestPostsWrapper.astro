@@ -1,0 +1,53 @@
+---
+// A minimal Astro wrapper that shows/hides its slot based on the Pagefind search state.
+// Usage:
+// <LatestPostsWrapper>
+//   <LatestPosts posts={posts} />
+// </LatestPostsWrapper>
+
+const { id = 'latest-posts-wrapper' } = Astro.props;
+---
+
+<div id={id} class="latest-posts-wrapper" data-latest-posts>
+  <slot />
+</div>
+
+<script>
+  const wrapper = document.querySelector<HTMLElement>('[data-latest-posts]');
+  const searchContainer = document.getElementById('search');
+
+  if (wrapper && searchContainer) {
+    const getSearchInput = () =>
+      searchContainer.querySelector<HTMLInputElement>(
+        'input.pagefind-ui__search-input, input[type="search"], input[type="text"]',
+      );
+
+    const syncVisibility = () => {
+      const input = getSearchInput();
+      const hasQuery = Boolean(input?.value.trim());
+      wrapper.toggleAttribute('hidden', hasQuery);
+    };
+
+    document.addEventListener('input', (event) => {
+      if (event.target instanceof HTMLInputElement &&
+          event.target.closest('#search')) {
+        syncVisibility();
+      }
+    });
+
+    document.addEventListener('click', (event) => {
+      if (event.target instanceof Element &&
+          event.target.closest('.pagefind-ui__search-clear')) {
+        requestAnimationFrame(syncVisibility);
+      }
+    });
+
+    document.addEventListener('keyup', (event) => {
+      if (event.key === 'Escape') {
+        requestAnimationFrame(syncVisibility);
+      }
+    });
+
+    syncVisibility();
+  }
+</script>
