@@ -1,9 +1,9 @@
 <svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
   <!-- Background -->
-  <rect width="1200" height="630" fill="#18181b"/>
+  <rect width="1200" height="630" fill="#faf7f0"/>
 
   <!-- Accent bar top -->
-  <rect width="1200" height="6" fill="#0284c7"/>
+  <rect width="1200" height="6" fill="#3f6b4f"/>
 
   <!-- Site title -->
   <text
@@ -12,9 +12,9 @@
     font-family="system-ui, -apple-system, sans-serif"
     font-size="80"
     font-weight="700"
-    fill="#f4f4f5"
+    fill="#2b2a27"
     letter-spacing="-1"
-  >Dev Jurnal</text>
+  >Tinker</text>
 
   <!-- Tagline -->
   <text
@@ -23,8 +23,8 @@
     font-family="system-ui, -apple-system, sans-serif"
     font-size="32"
     font-weight="400"
-    fill="#a1a1aa"
-  >Notes on software development, tech, and work.</text>
+    fill="#66625a"
+  >Experiments and things I've learned.</text>
 
   <!-- Domain -->
   <text
@@ -33,6 +33,6 @@
     font-family="system-ui, -apple-system, sans-serif"
     font-size="24"
     font-weight="400"
-    fill="#0284c7"
+    fill="#3f6b4f"
   >mmdmthr.github.io</text>
 </svg>
