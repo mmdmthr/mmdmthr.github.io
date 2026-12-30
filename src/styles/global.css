@@ -208,6 +208,11 @@ body > footer p {
   margin-top: 2.5rem;
 }
 
+.prose p {
+  text-align: justify;
+  hyphens: auto;
+}
+
 .prose h2 {
   margin: 2.75rem 0 1rem;
 }
