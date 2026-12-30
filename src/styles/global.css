@@ -209,8 +209,13 @@ body > footer p {
 }
 
 .prose p {
-  text-align: justify;
-  hyphens: auto;
+  text-wrap: pretty;
+}
+
+@media (min-width: 36rem) {
+  .prose p {
+    text-align: justify;
+  }
 }
 
 .prose h2 {
