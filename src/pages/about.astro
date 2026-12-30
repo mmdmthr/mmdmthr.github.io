@@ -1,7 +1,6 @@
 ---
-import BaseHead from '../components/BaseHead.astro';
-import Header from '../components/Header.astro';
-import Footer from '../components/Footer.astro';
+import Base from '../layouts/Base.astro';
+import { GITHUB_URL, GROVE_URL } from '../consts';
 
 const jsonLd = {
 	'@context': 'https://schema.org',
@@ -16,64 +15,28 @@ const jsonLd = {
 };
 ---
 
-<!doctype html>
-<html lang="en" class="scroll-smooth">
-	<head>
-		<BaseHead
-			title="About Me"
-			description="I'm Hari, a software developer who builds tools that help people work better. I write about software development, tech, and work on my blog."
-		/>
-		<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
-	</head>
-	<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 min-h-screen">
-		<Header />
-		<main class="content-container py-8">
-			<article class="max-w-3xl mx-auto">
-				<header class="mb-8 text-center">
-					<h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 dark:text-gray-100 leading-tight mb-6">
-						About Me
-					</h1>
-					<hr class="w-16 h-0.5 bg-primary-500 border-0 mx-auto mt-6" />
-				</header>
-
-				<div class="prose-vitesse">
-					<p>
-						Hi, I'm Hari — a developer with a practical mindset, a love for learning, and a strong belief in building software that works for real people and solve real problems.
-						I've worked on internal systems (dashboards, tools, and APIs).
-						I've worked across professional teams, freelance projects, and small business initiatives.
-						I believe the best software is the one people actually want to use — fast, simple, and built with empathy.
-					</p>
-
-					<h2>Professional Experience</h2>
-					<p>
-						I've been part of teams that built full-stack MVPs, including a job portal and an accounting platform.
-						I've worked as a backend developer for a property tech platform, helping scale systems and improve reliability.
-						I've also worked closely with non-technical teams to understand what they truly need, and translate that into software that supports their work — not slows them down.
-						My development work spans both frontend and backend, with a focus on JavaScript and PHP.
-					</p>
-
-					<h2>What Drives Me</h2>
-					<p>
-						I'm a curious problem-solver. I'm not afraid to dive into something I don't yet know, and I care about doing things properly — sometimes too much.
-						I'm learning to balance best practices with delivering fast, usable results.
-						People don't always need the perfect app, but they do need something that works and grows with them.
-					</p>
-
-					<h2>Writing</h2>
-					<p>
-						I write regularly about tech, work, and life on my blog. Sometimes I explore topics like digital minimalism and solo entrepreneurship.
-					</p>
-
-					<p>
-						If you're looking for someone to help build tools for your team — or just want to chat about lean development, automation, or ideas — feel free to <a href="mailto:muhhari@gmail.com">reach out</a>.
-					</p>
-
-					<p>
-						Thanks for stopping by.
-					</p>
-				</div>
-			</article>
-		</main>
-		<Footer />
-	</body>
-</html>
+<Base
+	title="About"
+	description="Tinker is where Hari, a software developer based in Indonesia, writes down experiments and things learned along the way."
+>
+	<script slot="head" is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+	<h1>About</h1>
+	<p>I'm Hari, a software developer based in Indonesia.</p>
+	<p>
+		Tinker is where I write down what I try and what I learn from it. Some notes start with
+		curiosity, like <a href="/blog/2026/rendering-mountain-terrain-with-three-js/">rendering a mountain
+		in the browser</a>. Others come from work, like <a href="/blog/2025/duplication-vs-wrong-abstraction/">when
+		to leave duplicated code alone</a>, or what I remember from <a
+		href="/blog/2026/first-job-experience-as-web-developer/">my first job</a>.
+	</p>
+	<p>
+		I write because it shows me what I haven't understood yet. If I can't explain something in plain
+		words, I probably need to look at it again. So read these as notes from someone still learning,
+		not as the final word.
+	</p>
+	<p>
+		The things I make on my own live on <a href={GROVE_URL}>Grove</a>, and my public code is on
+		<a href={GITHUB_URL}>GitHub</a>. If a note was useful, or you think I got something wrong, I'd like
+		to hear about it: <a href="mailto:muhhari@gmail.com">send me an email</a>.
+	</p>
+</Base>
