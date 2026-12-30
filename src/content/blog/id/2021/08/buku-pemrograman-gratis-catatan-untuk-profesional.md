@@ -1,7 +1,6 @@
 ---
 title: Buku Pemrograman Gratis - Seri Catatan untuk Profesional
 pubDate: 2021-08-14
-description: ''
 tags: 'notes'
 ---
 

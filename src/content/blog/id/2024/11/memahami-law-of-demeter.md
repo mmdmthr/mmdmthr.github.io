@@ -1,7 +1,6 @@
 ---
 title: 'Memahami Law of Demeter'
 pubDate: 2024-11-23
-description: ''
 tags: 'notes'
 ---
 

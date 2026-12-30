@@ -1,7 +1,6 @@
 ---
 title: Aturan FIRST dalam Clean Test
 pubDate: 2022-08-01
-description: ''
 tags: 'testing'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: Membuat Website JAMStack
 pubDate: 2021-03-06
-description: ''
 tags: 'how to'
 ---
 

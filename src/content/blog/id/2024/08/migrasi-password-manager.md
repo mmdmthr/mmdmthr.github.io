@@ -1,7 +1,6 @@
 ---
 title: 'Migrasi Password Manager ke Bitwarden'
 pubDate: 2024-08-10
-description: ''
 tags: 'notes'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: Memulai Jadi Programmer
 pubDate: 2020-07-15
-description: ''
 tags: 'how to'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: 'Daftar Kursus AI Gratis'
 pubDate: 2024-07-06
-description: ''
 tags: 'notes'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: 'Stuck di Karir'
 pubDate: 2023-10-07
-description: ''
 tags: 'notes'
 ---
 

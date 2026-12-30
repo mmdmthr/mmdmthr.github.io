@@ -1,7 +1,6 @@
 ---
 title: Membuat Template Email di Gmail
 pubDate: 2022-04-14
-description: ''
 tags: 'productivity'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: 'Belajar Apapun dengan Metode Feynman'
 pubDate: 2023-07-07
-description: ''
 tags: 'notes'
 ---
 

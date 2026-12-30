@@ -1,7 +1,6 @@
 ---
 title: 'Understanding Basic Terrain Concepts in 3D Graphics'
 pubDate: 2026-05-16
-description: 'A beginner-friendly exploration of the core concepts behind 3D terrain rendering in Three.js — understanding heightmaps, vertices, triangles, and how elevation data becomes a real-time 3D mountain mesh in the browser.'
 tags: 'notes'
 ---
 

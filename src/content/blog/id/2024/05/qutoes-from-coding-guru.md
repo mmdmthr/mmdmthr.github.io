@@ -1,7 +1,6 @@
 ---
 title: 'Quotes from Coding Guru'
 pubDate: 2024-05-23
-description: ''
 tags: 'notes'
 ---
 

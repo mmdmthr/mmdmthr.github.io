@@ -1,7 +1,6 @@
 ---
 title: 'Menulis Versi Package Dependency dalam Pengembangan Perangkat Lunak'
 pubDate: 2023-08-23
-description: ''
 tags: 'notes'
 ---
 

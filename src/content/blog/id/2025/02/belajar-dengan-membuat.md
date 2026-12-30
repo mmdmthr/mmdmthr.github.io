@@ -1,7 +1,6 @@
 ---
 title: 'Belajar dengan Membuat'
 pubDate: 2025-02-08
-description: ''
 tags: 'notes'
 ---
 

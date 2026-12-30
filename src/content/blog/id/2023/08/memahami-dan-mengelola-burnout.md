@@ -1,7 +1,6 @@
 ---
 title: 'Memahami Burnout dan Cara Mengelolanya untuk Kesehatan Mental'
 pubDate: 2023-08-02
-description: ''
 tags: 'notes'
 ---
 

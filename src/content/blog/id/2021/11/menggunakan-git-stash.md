@@ -1,7 +1,6 @@
 ---
 title: Menggunakan Git Stash
 pubDate: 2021-11-18
-description: ''
 tags: 'git'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: Peta Jalan Web Developer
 pubDate: 2020-07-15
-description: ''
 tags: 'notes'
 ---
 

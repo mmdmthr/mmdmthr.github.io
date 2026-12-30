@@ -1,7 +1,6 @@
 ---
 title: 'Masalah Mengelola Tanggal dan Waktu'
 pubDate: 2024-05-11
-description: ''
 tags: 'notes'
 ---
 

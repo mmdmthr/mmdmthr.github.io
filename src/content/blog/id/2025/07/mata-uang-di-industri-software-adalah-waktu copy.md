@@ -1,7 +1,6 @@
 ---
 title: 'Metriks Kerumitan Kode'
 pubDate: 2025-07-12
-description: ''
 tags: 'notes'
 ---
 

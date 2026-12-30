@@ -1,7 +1,6 @@
 ---
 title: Perbedaan Git Reset dan Git Revert
 pubDate: 2022-06-26
-description: ''
 tags: 'git'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: 'Big O Notation Cheatseet'
 pubDate: 2024-07-13
-description: ''
 tags: 'notes'
 ---
 

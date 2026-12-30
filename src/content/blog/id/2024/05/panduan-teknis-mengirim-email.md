@@ -1,7 +1,6 @@
 ---
 title: 'Panduan Teknis Mengirim Email untuk Developer'
 pubDate: 2024-05-17
-description: ''
 tags: 'notes'
 ---
 

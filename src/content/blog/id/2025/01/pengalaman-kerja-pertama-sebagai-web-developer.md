@@ -1,7 +1,6 @@
 ---
 title: 'Pengalaman Kerja Pertama Sebagai Web Developer'
 pubDate: 2025-01-05
-description: ''
 tags: 'notes'
 ---
 

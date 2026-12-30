@@ -1,7 +1,6 @@
 ---
 title: Menggunakan Dua Profil Git 
 pubDate: 2022-01-18
-description: ''
 tags: 'git'
 ---
 

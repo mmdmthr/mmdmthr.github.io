@@ -1,7 +1,6 @@
 ---
 title: 'Apa Itu .env File?'
 pubDate: 2024-02-08
-description: ''
 tags: 'notes'
 ---
 

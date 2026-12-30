@@ -1,7 +1,6 @@
 ---
 title: 'Mengenal Tiket Jira: Epic, Story, Bug, Task, dan Subtask dalam Manajemen Proyek'
 pubDate: 2023-06-08
-description: ''
 tags: 'notes'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: Visi Elon Musk
 pubDate: 2021-03-13
-description: ''
 tags: 'notes'
 ---
 

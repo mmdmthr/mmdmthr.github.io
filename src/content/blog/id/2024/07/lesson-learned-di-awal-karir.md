@@ -1,7 +1,6 @@
 ---
 title: 'Lesson Learned di Awal Karir'
 pubDate: 2024-07-20
-description: ''
 tags: 'notes'
 ---
 

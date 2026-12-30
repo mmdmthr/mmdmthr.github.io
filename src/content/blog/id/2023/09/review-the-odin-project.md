@@ -1,7 +1,6 @@
 ---
 title: 'Review Coding Bootcamp Online Gratis The Odin Project'
 pubDate: 2023-09-16
-description: ''
 tags: 'notes'
 ---
 

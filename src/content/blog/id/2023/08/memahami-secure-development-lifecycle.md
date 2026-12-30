@@ -1,7 +1,6 @@
 ---
 title: 'Memahami Secure Development Lifecycle (SDLC)'
 pubDate: 2023-08-30
-description: ''
 tags: 'notes'
 ---
 

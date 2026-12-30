@@ -1,7 +1,6 @@
 ---
 title: Tiga Hukum Test Driven Development
 pubDate: 2022-08-17
-description: ''
 tags: 'testing'
 ---
 

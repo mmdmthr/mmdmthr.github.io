@@ -1,7 +1,6 @@
 ---
 title: Normalisasi Database
 pubDate: 2021-07-25
-description: ''
 tags: 'database'
 ---
 

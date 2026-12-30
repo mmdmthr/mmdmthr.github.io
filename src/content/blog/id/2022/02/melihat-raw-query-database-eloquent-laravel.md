@@ -1,7 +1,6 @@
 ---
 title: Melihat Raw Query Database Eloquent Laravel
 pubDate: 2022-02-25
-description: ''
 tags: 'laravel'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: 'Cara Belajar Lebih Baik dan Lebih Cepat sebagai Programmer'
 pubDate: 2023-08-16
-description: ''
 tags: 'notes'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: 'Ajari Diri Anda Pemrograman dalam Sepuluh Tahun'
 pubDate: 2024-02-15
-description: ''
 tags: 'notes'
 ---
 

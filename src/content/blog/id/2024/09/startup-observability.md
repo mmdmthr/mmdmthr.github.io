@@ -1,7 +1,6 @@
 ---
 title: 'Startup Observability'
 pubDate: 2024-09-22
-description: ''
 tags: 'notes'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: 'Belajar dari Hackathon Global: Bangun AI untuk Ekstraksi Sertifikat'
 pubDate: 2025-06-14
-description: ''
 tags: 'notes'
 ---
 

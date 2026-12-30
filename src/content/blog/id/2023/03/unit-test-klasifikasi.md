@@ -1,7 +1,6 @@
 ---
 title: Unit Test - Klasifikasi
 pubDate: 2023-03-25
-description: ''
 tags: 'testing'
 ---
 

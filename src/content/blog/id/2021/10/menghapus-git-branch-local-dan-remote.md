@@ -1,7 +1,6 @@
 ---
 title: Menghapus Git Branch Local dan Remote
 pubDate: 2021-10-18
-description: ''
 tags: 'git'
 ---
 

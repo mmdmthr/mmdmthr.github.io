@@ -1,7 +1,6 @@
 ---
 title: 'Test Double: Mock dan Stub'
 pubDate: 2024-11-09
-description: ''
 tags: 'testing'
 ---
 

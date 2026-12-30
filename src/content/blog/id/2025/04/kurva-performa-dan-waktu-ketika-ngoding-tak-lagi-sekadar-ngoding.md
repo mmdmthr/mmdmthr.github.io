@@ -1,7 +1,6 @@
 ---
 title: 'Kurva Performa dan Waktu: Ketika Ngoding Tak Lagi Sekadar Ngoding'
 pubDate: 2025-04-05
-description: ''
 tags: 'notes'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: "Why Most Internal Tools Fail (and How to Build One That Doesn’t)"
 pubDate: 2025-05-17
-description: "Lessons learned from building custom software for real operational problems"
 tags: ["product", "internal tools", "software", "startups"]
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: 'Writing Is an Essential Skill for Software Developers'
 pubDate: 2026-12-12
-description: 'Software development is knowledge work, writing skill is essential'
 tags: 'notes'
 ---
 

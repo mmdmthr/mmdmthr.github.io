@@ -1,7 +1,6 @@
 ---
 title: Auto Build dan Deploy Gatsby Site ke GitHub Page dengan GitHub Action
 pubDate: 2023-06-03
-description: ''
 tags: 'notes'
 ---
 

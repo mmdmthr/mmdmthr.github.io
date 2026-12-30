@@ -1,7 +1,6 @@
 ---
 title: Stop MySQL dari Start Up
 pubDate: 2022-09-15
-description: ''
 tags: 'notes'
 ---
 

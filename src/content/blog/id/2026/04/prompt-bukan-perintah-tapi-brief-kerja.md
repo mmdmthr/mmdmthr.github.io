@@ -1,7 +1,6 @@
 ---
 title: 'Prompt Bukan Perintah, Tapi Brief Kerja'
 pubDate: 2026-04-03
-description: ''
 tags: 'notes'
 ---
 

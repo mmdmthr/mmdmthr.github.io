@@ -1,7 +1,6 @@
 ---
 title: 'Make It Work, Make It Right, Make It Fast'
 pubDate: 2025-01-18
-description: ''
 tags: 'notes'
 ---
 

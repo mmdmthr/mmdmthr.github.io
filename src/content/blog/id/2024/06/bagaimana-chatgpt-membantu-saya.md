@@ -1,7 +1,6 @@
 ---
 title: 'Bagaimana ChatGPT Membantu Saya dalam Kehidupan Sehari-hari'
 pubDate: 2024-06-01
-description: ''
 tags: 'notes'
 ---
 

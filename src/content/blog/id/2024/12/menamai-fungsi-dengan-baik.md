@@ -1,7 +1,6 @@
 ---
 title: 'Menamai Fungsi dengan Baik'
 pubDate: 2024-12-14
-description: ''
 tags: 'notes'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: 'Dari Junior menjadi Senior Developer'
 pubDate: 2024-11-16
-description: ''
 tags: 'notes'
 ---
 

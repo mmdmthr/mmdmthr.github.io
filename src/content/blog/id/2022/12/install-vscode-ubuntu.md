@@ -1,7 +1,6 @@
 ---
 title: Install VS Code di Ubuntu
 pubDate: 2022-12-15
-description: ''
 tags: 'notes'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: 'Rendering Mountain Terrain with Three.js'
 pubDate: 2026-05-20
-description: 'After understanding the basics of heightmaps, vertices, and triangle meshes, I tried rendering a real mountain terrain in the browser using DEMNAS elevation data.'
 tags: 'notes'
 ---
 

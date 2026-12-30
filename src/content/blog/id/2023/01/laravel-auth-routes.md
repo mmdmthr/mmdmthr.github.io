@@ -1,7 +1,6 @@
 ---
 title: Laravel Auth Routes
 pubDate: 2023-01-03
-description: ''
 tags: 'laravel'
 ---
 

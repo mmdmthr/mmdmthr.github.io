@@ -1,7 +1,6 @@
 ---
 title: Perbedaan const dan let
 pubDate: 2021-07-24
-description: ''
 tags: 'javascript'
 ---
 

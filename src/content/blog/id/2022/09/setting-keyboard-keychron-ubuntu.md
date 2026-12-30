@@ -1,7 +1,6 @@
 ---
 title: Setting Keyboard Keychron K2 di Ubuntu
 pubDate: 2022-09-12
-description: ''
 tags: 'notes'
 ---
 

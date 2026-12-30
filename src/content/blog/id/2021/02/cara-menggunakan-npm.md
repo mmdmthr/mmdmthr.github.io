@@ -1,7 +1,6 @@
 ---
 title: Cara Menggunakan NPM
 pubDate: 2021-02-17
-description: ''
 tags: 'how to'
 ---
 

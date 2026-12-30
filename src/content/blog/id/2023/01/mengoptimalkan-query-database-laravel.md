@@ -1,7 +1,6 @@
 ---
 title: Mengoptimalkan Query Database di Laravel
 pubDate: 2023-01-28
-description: ''
 tags: 'laravel'
 ---
 

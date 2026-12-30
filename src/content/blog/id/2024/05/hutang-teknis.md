@@ -1,7 +1,6 @@
 ---
 title: 'Hutang Teknis (Technical Debt)'
 pubDate: 2024-05-05
-description: ''
 tags: 'notes'
 ---
 

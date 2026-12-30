@@ -1,7 +1,6 @@
 ---
 title: Dconf Editor
 pubDate: 2022-05-05
-description: ''
 tags: 'how to'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: Panduan Membuat CI/CD dengan GitHub Action
 pubDate: 2023-06-23
-description: ''
 tags: 'notes'
 ---
 

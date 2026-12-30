@@ -1,7 +1,6 @@
 ---
 title: Tips Routing Laravel - Bagian 2
 pubDate: 2023-02-25
-description: ''
 tags: 'laravel'
 ---
 

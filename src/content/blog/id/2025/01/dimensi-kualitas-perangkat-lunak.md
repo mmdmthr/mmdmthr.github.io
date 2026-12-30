@@ -1,7 +1,6 @@
 ---
 title: 'Dimensi Kualitas Perangkat Lunak'
 pubDate: 2025-01-13
-description: ''
 tags: 'notes'
 ---
 

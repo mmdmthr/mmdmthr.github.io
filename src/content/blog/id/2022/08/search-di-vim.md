@@ -1,7 +1,6 @@
 ---
 title: Search di Vim
 pubDate: 2022-08-02
-description: ''
 tags: 'notes'
 ---
 

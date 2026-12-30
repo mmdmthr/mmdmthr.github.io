@@ -1,7 +1,6 @@
 ---
 title: 'Struktur URL: Memahami Komponen-Komponennya'
 pubDate: 2023-07-13
-description: ''
 tags: 'notes'
 ---
 

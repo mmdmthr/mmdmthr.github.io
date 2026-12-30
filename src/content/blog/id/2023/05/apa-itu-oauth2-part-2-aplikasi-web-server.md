@@ -1,7 +1,6 @@
 ---
 title: Apa Itu OAuth2 part 2 - Aplikasi Web Server
 pubDate: 2023-05-06
-description: ''
 tags: 'notes'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: Apa Itu OAuth2 part 1
 pubDate: 2023-04-16
-description: ''
 tags: 'notes'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: 'Trade-off: Best Practice Cost vs ROI'
 pubDate: 2025-05-17
-description: ''
 tags: 'notes'
 ---
 

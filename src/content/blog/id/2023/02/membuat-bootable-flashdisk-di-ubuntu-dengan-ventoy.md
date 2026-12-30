@@ -1,7 +1,6 @@
 ---
 title: Membuat Bootable Flashdisk Windows di Ubuntu dengan Ventoy
 pubDate: 2023-02-05
-description: ''
 tags: 'notes'
 ---
 

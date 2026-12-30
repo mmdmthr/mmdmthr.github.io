@@ -1,7 +1,6 @@
 ---
 title: 'Meningkatkan Produktivitas Pengembangan Perangkat Lunak dengan ChatGPT'
 pubDate: 2023-07-25
-description: ''
 tags: 'notes'
 ---
 

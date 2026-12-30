@@ -1,7 +1,6 @@
 ---
 title: Mengirim Email Menggunakan Mailgun pada Laravel
 pubDate: 2021-09-18
-description: ''
 tags: 'laravel'
 ---
 

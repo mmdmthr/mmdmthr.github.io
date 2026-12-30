@@ -1,7 +1,6 @@
 ---
 title: 'Alternatif Pattern untuk Menangani Error'
 pubDate: 2025-03-22
-description: ''
 tags: 'notes'
 ---
 

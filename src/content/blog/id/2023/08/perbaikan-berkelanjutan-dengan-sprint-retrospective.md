@@ -1,7 +1,6 @@
 ---
 title: 'Perbaikan Berkelanjutan dengan Sprint Retrospective'
 pubDate: 2023-08-19
-description: ''
 tags: 'notes'
 ---
 

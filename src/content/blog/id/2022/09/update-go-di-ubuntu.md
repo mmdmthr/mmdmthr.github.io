@@ -1,7 +1,6 @@
 ---
 title: Update Versi Go di Ubuntu
 pubDate: 2022-09-04
-description: ''
 tags: 'notes'
 ---
 

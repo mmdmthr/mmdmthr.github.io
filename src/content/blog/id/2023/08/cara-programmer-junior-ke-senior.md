@@ -1,7 +1,6 @@
 ---
 title: 'Cara Programmer Junior menjadi Senior 1'
 pubDate: 2023-08-12
-description: ''
 tags: 'notes'
 ---
 

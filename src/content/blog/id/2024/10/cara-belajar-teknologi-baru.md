@@ -1,7 +1,6 @@
 ---
 title: 'Cara Belajar Teknologi Baru'
 pubDate: 2024-10-26
-description: ''
 tags: 'notes'
 ---
 

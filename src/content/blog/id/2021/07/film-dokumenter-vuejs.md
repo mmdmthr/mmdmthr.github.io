@@ -1,7 +1,6 @@
 ---
 title: Film Dokumenter Sejarah Vue JS
 pubDate: 2021-07-10
-description: ''
 tags: 'notes'
 ---
 

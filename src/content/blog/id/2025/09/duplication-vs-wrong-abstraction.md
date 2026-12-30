@@ -1,7 +1,6 @@
 ---
 title: 'Duplikasi vs Abstraksi yang Keliru'
 pubDate: 2025-09-29
-description: ''
 tags: 'notes'
 ---
 

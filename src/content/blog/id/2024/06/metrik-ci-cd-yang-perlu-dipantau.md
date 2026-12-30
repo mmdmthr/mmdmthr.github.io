@@ -1,7 +1,6 @@
 ---
 title: '5 Metriks CI/CD yang Perlu Dipantau'
 pubDate: 2024-06-14
-description: ''
 tags: 'notes'
 ---
 

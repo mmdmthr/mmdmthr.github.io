@@ -1,7 +1,6 @@
 ---
 title: 'Apa itu Docker Compose?'
 pubDate: 2023-12-10
-description: ''
 tags: 'notes'
 ---
 

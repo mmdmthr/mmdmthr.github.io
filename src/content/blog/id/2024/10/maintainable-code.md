@@ -1,7 +1,6 @@
 ---
 title: 'Maintainable Code'
 pubDate: 2024-10-19
-description: ''
 tags: 'notes'
 ---
 

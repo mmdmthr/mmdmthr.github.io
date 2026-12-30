@@ -1,7 +1,6 @@
 ---
 title: PHP Truthy dan Falsy Value
 pubDate: 2022-07-24
-description: ''
 tags: 'php'
 ---
 

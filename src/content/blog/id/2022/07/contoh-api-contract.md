@@ -1,7 +1,6 @@
 ---
 title: Contoh API Contract
 pubDate: 2022-08-01
-description: ''
 tags: 'notes'
 ---
 

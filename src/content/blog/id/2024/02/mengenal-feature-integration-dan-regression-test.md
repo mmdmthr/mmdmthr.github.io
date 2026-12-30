@@ -1,7 +1,6 @@
 ---
 title: 'Mengenal Feature Test, Integration Test, dan Regression Test'
 pubDate: 2024-02-12
-description: ''
 tags: 'notes'
 ---
 

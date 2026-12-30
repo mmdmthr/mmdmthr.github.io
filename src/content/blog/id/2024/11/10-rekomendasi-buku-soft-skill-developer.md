@@ -1,7 +1,6 @@
 ---
 title: '10 Rekomendasi Buku untuk Meningkatkan Soft Skill Developer'
 pubDate: 2024-11-03
-description: ''
 tags: 'notes'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: 'Install Rubygems Error: This file is owned by your OS, not by rubygems upstream'
 pubDate: 2023-07-01
-description: ''
 tags: 'notes'
 ---
 

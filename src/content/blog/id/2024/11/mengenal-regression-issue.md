@@ -1,7 +1,6 @@
 ---
 title: 'Mengenal Regression Issue'
 pubDate: 2024-11-30
-description: ''
 tags: 'testing'
 ---
 

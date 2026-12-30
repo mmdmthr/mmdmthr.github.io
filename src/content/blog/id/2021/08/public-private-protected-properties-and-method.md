@@ -1,7 +1,6 @@
 ---
 title: Property dan Method Public, Private, Protected
 pubDate: 2021-08-08
-description: ''
 tags: 'php'
 ---
 

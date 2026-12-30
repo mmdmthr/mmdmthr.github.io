@@ -1,7 +1,6 @@
 ---
 title: 'Membaca Flame Graph'
 pubDate: 2023-10-02
-description: ''
 tags: 'notes'
 ---
 

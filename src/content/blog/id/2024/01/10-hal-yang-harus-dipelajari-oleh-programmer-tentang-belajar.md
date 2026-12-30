@@ -1,7 +1,6 @@
 ---
 title: '10 Hal yang Harus Dipelajari oleh Programmer tentang "Belajar"'
 pubDate: 2024-01-22
-description: ''
 tags: 'notes'
 ---
 

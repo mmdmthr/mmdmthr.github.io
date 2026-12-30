@@ -1,7 +1,6 @@
 ---
 title: Film Dokumenter Bill Gates
 pubDate: 2021-02-26
-description: ''
 tags: 'notes'
 ---
 

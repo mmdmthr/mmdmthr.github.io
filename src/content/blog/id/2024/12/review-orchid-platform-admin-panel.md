@@ -1,7 +1,6 @@
 ---
 title: 'Review Orchid Platform Admin Panel'
 pubDate: 2024-12-22
-description: ''
 tags: 'notes'
 ---
 

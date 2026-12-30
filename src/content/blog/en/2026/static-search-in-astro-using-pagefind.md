@@ -1,7 +1,6 @@
 ---
 title: 'Implementing Static Search in Astro Using Pagefind'
 pubDate: 2026-04-12
-description: 'Learn how to implement a fast, static search feature in Astro using Pagefind—no custom scripts or heavy JavaScript required.'
 tags: 'notes'
 ---
 

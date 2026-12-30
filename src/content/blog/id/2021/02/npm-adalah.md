@@ -1,7 +1,6 @@
 ---
 title: NPM Adalah
 pubDate: 2021-02-20
-description: ''
 tags: 'notes'
 ---
 

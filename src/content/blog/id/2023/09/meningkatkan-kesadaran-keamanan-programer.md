@@ -1,7 +1,6 @@
 ---
 title: 'Meningkatkan Kesadaran Keamanan Programer'
 pubDate: 2023-09-02
-description: ''
 tags: 'notes'
 ---
 

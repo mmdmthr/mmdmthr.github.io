@@ -1,7 +1,6 @@
 ---
 title: 'Memahami Webhook'
 pubDate: 2024-10-15
-description: ''
 tags: 'notes'
 ---
 

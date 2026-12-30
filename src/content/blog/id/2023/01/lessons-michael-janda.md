@@ -1,7 +1,6 @@
 ---
 title: Professional Lessons from Michael Janda
 pubDate: 2023-01-01
-description: ''
 tags: 'notes'
 ---
 

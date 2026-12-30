@@ -1,7 +1,6 @@
 ---
 title: 'Memilih Web Framework yang Tepat: Panduan untuk Pemula dan Profesional'
 pubDate: 2025-06-01
-description: ''
 tags: 'notes'
 ---
 

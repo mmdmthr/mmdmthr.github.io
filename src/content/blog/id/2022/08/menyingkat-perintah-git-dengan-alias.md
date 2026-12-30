@@ -1,7 +1,6 @@
 ---
 title: Menyingkat Perintah Git dengan Alias
 pubDate: 2022-08-07
-description: ''
 tags: 'git'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: 'Belajar tentang Exception'
 pubDate: 2025-02-22
-description: ''
 tags: 'notes'
 ---
 

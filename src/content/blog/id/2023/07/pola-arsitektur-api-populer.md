@@ -1,7 +1,6 @@
 ---
 title: '6 Pola Arsitektur API yang Populer Saat Ini'
 pubDate: 2023-07-22
-description: ''
 tags: 'notes'
 ---
 

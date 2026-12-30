@@ -1,7 +1,6 @@
 ---
 title: 'Projek Gunung Nusantara'
 pubDate: 2024-03-11
-description: ''
 tags: 'notes'
 ---
 

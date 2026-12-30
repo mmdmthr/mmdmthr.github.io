@@ -1,7 +1,6 @@
 ---
 title: Update Snap Store
 pubDate: 2022-10-15
-description: ''
 tags: 'notes'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: 'Ekspektasi Pada Developer Senior, Lebih Dari Sekadar Menulis Kode'
 pubDate: 2025-01-25
-description: ''
 tags: 'notes'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: Kompromi dalam Pengembangan Perangkat Lunak
 pubDate: 2023-05-13
-description: ''
 tags: 'notes'
 ---
 

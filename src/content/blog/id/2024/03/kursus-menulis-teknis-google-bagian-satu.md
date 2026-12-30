@@ -1,7 +1,6 @@
 ---
 title: 'Kursus Menulis Teknis Google - Bagian Dua'
 pubDate: 2024-03-02
-description: ''
 tags: 'notes'
 ---
 

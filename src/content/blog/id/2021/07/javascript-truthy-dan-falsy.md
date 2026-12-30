@@ -1,7 +1,6 @@
 ---
 title: JavaScript Truthy dan Falsy
 pubDate: 2021-07-22
-description: ''
 tags: 'javascript'
 ---
 

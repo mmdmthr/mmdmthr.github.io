@@ -1,7 +1,6 @@
 ---
 title: 'Komunikasi Online Efektif dan Efisien'
 pubDate: 2024-03-16
-description: ''
 tags: 'notes'
 ---
 

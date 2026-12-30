@@ -1,7 +1,6 @@
 ---
 title: Cara Install Laravel
 pubDate: 2021-07-10
-description: ''
 tags: 'laravel'
 ---
 

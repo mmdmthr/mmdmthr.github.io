@@ -1,7 +1,6 @@
 ---
 title: Laravel Security
 pubDate: 2022-12-26
-description: ''
 tags: 'laravel'
 ---
 

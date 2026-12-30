@@ -1,7 +1,6 @@
 ---
 title: 'Seremoni Scrum'
 pubDate: 2024-04-06
-description: ''
 tags: 'notes'
 ---
 

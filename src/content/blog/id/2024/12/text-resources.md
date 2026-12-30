@@ -1,7 +1,6 @@
 ---
 title: 'Text Resources'
 pubDate: 2024-12-07
-description: ''
 tags: 'notes'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: Tips Sebelum Bertanya
 pubDate: 2023-03-05
-description: ''
 tags: 'notes'
 ---
 

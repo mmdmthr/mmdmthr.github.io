@@ -1,7 +1,6 @@
 ---
 title: 'Mata Uang di Industri Software adalah Waktu'
 pubDate: 2025-07-01
-description: ''
 tags: 'notes'
 ---
 

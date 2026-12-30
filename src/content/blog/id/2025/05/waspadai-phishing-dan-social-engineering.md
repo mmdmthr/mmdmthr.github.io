@@ -1,7 +1,6 @@
 ---
 title: 'Ancaman Keamanan Tak Selalu Teknis: Waspadai Phishing dan Social Engineering'
 pubDate: 2025-05-03
-description: ''
 tags: 'notes'
 ---
 

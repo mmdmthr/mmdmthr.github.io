@@ -1,7 +1,6 @@
 ---
 title: 'Static Code Analysis dengan PHPStan'
 pubDate: 2023-11-25
-description: ''
 tags: 'php'
 ---
 

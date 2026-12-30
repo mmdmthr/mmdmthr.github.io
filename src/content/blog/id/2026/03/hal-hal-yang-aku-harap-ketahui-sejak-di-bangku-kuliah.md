@@ -1,7 +1,6 @@
 ---
 title: 'Hal-hal yang Aku Harap Ketahui Sejak di Bangku Kuliah'
 pubDate: 2026-03-08
-description: ''
 tags: 'notes'
 ---
 

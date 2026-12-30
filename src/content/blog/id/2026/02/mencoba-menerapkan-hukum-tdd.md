@@ -1,7 +1,6 @@
 ---
 title: 'Mencoba Menerapkan Hukum TDD'
 pubDate: 2026-02-18
-description: ''
 tags: 'notes'
 ---
 

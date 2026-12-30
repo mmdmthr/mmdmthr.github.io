@@ -1,7 +1,6 @@
 ---
 title: Melihat Eksekusi Kode, Langkah demi Langkah
 pubDate: 2021-08-16
-description: ''
 tags: 'notes'
 ---
 

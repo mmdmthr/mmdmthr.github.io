@@ -1,7 +1,6 @@
 ---
 title: 'Sumber Belajar Favorit: Memaksimalkan Waktu dan Informasi'
 pubDate: 2024-12-28
-description: ''
 tags: 'notes'
 ---
 

@@ -1,7 +1,6 @@
 ---
 title: 'Mengoptimalkan Kinerja Aplikasi dengan DataDog APM'
 pubDate: 2023-08-05
-description: ''
 tags: 'notes'
 ---
 

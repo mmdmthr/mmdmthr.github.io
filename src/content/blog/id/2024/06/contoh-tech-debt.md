@@ -1,7 +1,6 @@
 ---
 title: 'Contoh Tech Debt'
 pubDate: 2024-06-07
-description: ''
 tags: 'notes'
 ---
 

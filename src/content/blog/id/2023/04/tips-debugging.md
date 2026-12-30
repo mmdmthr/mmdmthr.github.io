@@ -1,7 +1,6 @@
 ---
 title: Tips Debugging
 pubDate: 2023-04-08
-description: ''
 tags: 'notes'
 ---
 

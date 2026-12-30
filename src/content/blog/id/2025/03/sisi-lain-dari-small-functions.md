@@ -1,7 +1,6 @@
 ---
 title: 'Sisi Lain dari Small Functions'
 pubDate: 2025-03-08
-description: ''
 tags: 'notes'
 ---
 

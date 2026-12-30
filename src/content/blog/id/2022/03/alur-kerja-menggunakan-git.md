@@ -1,7 +1,6 @@
 ---
 title: Alur Kerja Menggunakan Git
 pubDate: 2022-05-16
-description: ''
 tags: 'git'
 ---
 

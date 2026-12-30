@@ -1,7 +1,6 @@
 ---
 title: 'Rekomendasi Buku Software Engineering, Karir dan Pengembangan Diri'
 pubDate: 2024-06-21
-description: ''
 tags: 'notes'
 ---
 
